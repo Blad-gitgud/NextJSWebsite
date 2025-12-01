@@ -22,7 +22,7 @@ export default function HomePage() {
             <h1 className="text-2xl md:text-3xl font-semibold">John Bladimer C. Sinson</h1>
             <p className="mt-1 text-sm md:text-base text-gray-700 dark:text-gray-200 max-w-lg mx-auto">
               Heya! I'm Blad, a passionate student, developer, and tech enthusiast. <br></br>
-            Welcome to my personal website where I share my projects, hobbies, and ways to get in touch!what you do.
+            Welcome to my personal website where I share my projects, hobbies, and ways to get in touch!
             </p>
           </div>
         </div>
