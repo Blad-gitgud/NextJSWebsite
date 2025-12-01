@@ -1,65 +1,44 @@
 import Image from "next/image";
+import Link from "next/link";
+import UselessButton from '@/components/UselessButton';
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <section
+      className="glass-card animate-pop relative z-20 w-full max-w-4xl mt-20 md:mt-0 px-6 py-4 rounded-3xl shadow-2xl overflow-hidden mx-auto"
+      style={{ maxHeight: 'calc(100vh - 6.5rem)' }} // keep content inside viewport beneath header/veil
+    >
+      <div className="flex flex-col gap-4 h-full justify-between">
+        <div className="flex flex-col items-center text-center space-y-3 animate-fade-up" style={{ animationDelay: '0.04s' }}>
+          <img
+            src="/profile.jpg"
+            alt="Profile"
+            width={192}
+            height={192}
+            className="w-36 h-36 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-lg"
+            loading="eager"
+          />
+          <div>
+            <h1 className="text-2xl md:text-3xl font-semibold">John Bladimer C. Sinson</h1>
+            <p className="mt-1 text-sm md:text-base text-gray-700 dark:text-gray-200 max-w-lg mx-auto">
+              Heya! I'm Blad, a passionate student, developer, and tech enthusiast. <br></br>
+            Welcome to my personal website where I share my projects, hobbies, and ways to get in touch!what you do.
+            </p>
+          </div>
+        </div>
+
+        <div className="w-full p-3 md:p-4 bg-white/60 dark:bg-gray-800/60 rounded-xl shadow-inner animate-fade-up" style={{ animationDelay: '0.08s' }}>
+          <h2 className="text-lg md:text-xl font-medium">Highlights</h2>
+          <p className="mt-2 text-sm md:text-base text-gray-700 dark:text-gray-300">
+            I've developed some web apps and made UIs for webscraper tools. Check out the Education and Hobbies sections to see what I've been up to!
+            <br></br><br></br> I also like to code dumb stuff on my free time. &gt; &lt;
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="text-center animate-fade-up" style={{ animationDelay: '0.12s' }}>
+          <UselessButton />
         </div>
-      </main>
-    </div>
+      </div>
+    </section>
   );
 }
